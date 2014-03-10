@@ -14,7 +14,7 @@ sites_dir = '/path/to/erpnext/sites'
 mkdir -p sites/{{ your_site_name }}/
 mv public sites/{{ your_site_name }}/public
 ```
-* make site_config.json
+* write site_config.json
 ```
 edit sites/{{ your_site_name }}/site_config.json
 ```
@@ -30,7 +30,7 @@ and add the following content
 ### Add a second site
 
 ```
-./lib/wnf.py --install dbname -- site_name
+./lib/wnf.py --install dbname --site name
 ```
 
 ### Updating ERPNext 
