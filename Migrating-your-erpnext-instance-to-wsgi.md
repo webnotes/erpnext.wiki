@@ -1,8 +1,9 @@
 * Backup your database and files using: Tools > Download Backup
-* Upgrade to Python 2.7+
+* Upgrade to Python 2.7+.
+        Check your python version with this command, `python -c "import platform; print platform.python_version()"`
 
 	* For CentOS, you can refer to http://toomuchdata.com/2012/06/25/how-to-install-python-2-7-3-on-centos-6-2/
-	* For Ubuntu, refer to http://askubuntu.com/questions/101591/how-do-i-install-python-2-7-2-on-ubuntu/101595#101595
+	* For Ubuntu, refer to http://askubuntu.com/questions/101591/how-do-i-install-python-2-7-2-on-ubuntu/101595#101595 (if you are on Ubuntu 12.04 LTS or later, you already are on python 2.7, having two of those causes issues).
 
 	Make sure you use **altinstall** so as not to break your existing operating system tools.
 
