@@ -20,4 +20,3 @@ Following steps were followed to update ERPNext to the latest version from the V
 14. Complete the installation through next steps providing the setup data
 
 Sarang Deshpande
-Systematrix Solutions
